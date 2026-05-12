@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Privacy Policy – ChineseToEnglish Translator</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --red: #C0392B;
+    --gold: #D4A853;
+    --ink: #1A1A2E;
+    --paper: #FAF7F2;
+    --muted: #7A7068;
+    --border: #E8E0D4;
+    --accent-bg: #FFF8EE;
+  }
+
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    background: var(--paper);
+    color: var(--ink);
+    font-family: 'DM Sans', sans-serif;
+    font-weight: 300;
+    line-height: 1.8;
+  }
+
+  /* ─── HEADER ─── */
+  header {
+    background: var(--ink);
+    color: #fff;
+    padding: 56px 40px 48px;
+    position: relative;
+    overflow: hidden;
+  }
+  header::before {
+    content: '中';
+    position: absolute;
+    right: -20px;
+    top: -30px;
+    font-size: 280px;
+    color: rgba(255,255,255,0.04);
+    font-family: serif;
+    line-height: 1;
+    pointer-events: none;
+  }
+  .header-tag {
+    display: inline-block;
+    background: var(--red);
+    color: #fff;
+    font-size: 11px;
+    font-weight: 500;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    padding: 4px 12px;
+    border-radius: 2px;
+    margin-bottom: 18px;
+  }
+  header h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(28px, 5vw, 46px);
+    font-weight: 700;
+    line-height: 1.15;
+    margin-bottom: 14px;
+  }
+  header h1 span { color: var(--gold); }
+  .header-meta {
+    font-size: 13px;
+    color: rgba(255,255,255,0.5);
+    letter-spacing: 0.5px;
+  }
+  .header-meta strong { color: rgba(255,255,255,0.8); font-weight: 500; }
+
+  /* ─── LAYOUT ─── */
+  .wrap {
+    max-width: 780px;
+    margin: 0 auto;
+    padding: 0 24px 80px;
+  }
+
+  /* ─── INTRO CARD ─── */
+  .intro-card {
+    background: var(--accent-bg);
+    border-left: 4px solid var(--gold);
+    border-radius: 0 8px 8px 0;
+    padding: 24px 28px;
+    margin: 44px 0 50px;
+    font-size: 15px;
+    color: #3D3530;
+  }
+
+  /* ─── SECTION ─── */
+  section {
+    margin-bottom: 48px;
+    border-bottom: 1px solid var(--border);
+    padding-bottom: 48px;
+  }
+  section:last-of-type { border-bottom: none; }
+
+  .section-num {
+    font-size: 11px;
+    font-weight: 500;
+    letter-spacing: 2.5px;
+    text-transform: uppercase;
+    color: var(--red);
+    margin-bottom: 6px;
+  }
+  h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 22px;
+    font-weight: 700;
+    color: var(--ink);
+    margin-bottom: 18px;
+  }
+
+  p { font-size: 15px; color: #3D3530; margin-bottom: 14px; }
+  p:last-child { margin-bottom: 0; }
+
+  ul {
+    list-style: none;
+    padding: 0;
+    margin: 14px 0;
+  }
+  ul li {
+    font-size: 15px;
+    color: #3D3530;
+    padding: 8px 0 8px 22px;
+    position: relative;
+    border-bottom: 1px dashed var(--border);
+  }
+  ul li:last-child { border-bottom: none; }
+  ul li::before {
+    content: '▸';
+    position: absolute;
+    left: 0;
+    color: var(--gold);
+    font-size: 12px;
+    top: 10px;
+  }
+
+  /* ─── HIGHLIGHT BOXES ─── */
+  .highlight {
+    background: #FFF2F2;
+    border: 1px solid #F5C6C2;
+    border-radius: 8px;
+    padding: 18px 22px;
+    margin: 18px 0;
+    font-size: 14px;
+    color: #7A2E28;
+  }
+  .highlight strong { display: block; margin-bottom: 4px; color: var(--red); font-weight: 500; }
+
+  .info-box {
+    background: #F0F7FF;
+    border: 1px solid #BDD8F5;
+    border-radius: 8px;
+    padding: 18px 22px;
+    margin: 18px 0;
+    font-size: 14px;
+    color: #1D4E89;
+  }
+
+  /* ─── CONTACT ─── */
+  .contact-block {
+    background: var(--ink);
+    color: #fff;
+    border-radius: 12px;
+    padding: 36px 40px;
+    margin-top: 50px;
+    text-align: center;
+  }
+  .contact-block h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 22px;
+    margin-bottom: 10px;
+    color: var(--gold);
+  }
+  .contact-block p { color: rgba(255,255,255,0.7); font-size: 14px; margin-bottom: 6px; }
+  .contact-block a { color: var(--gold); text-decoration: none; font-weight: 500; }
+
+  /* ─── FOOTER ─── */
+  footer {
+    text-align: center;
+    padding: 28px 24px;
+    font-size: 12px;
+    color: var(--muted);
+    border-top: 1px solid var(--border);
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap" style="padding-top:0; padding-bottom:0;">
+    <div class="header-tag">Google Play Store</div>
+    <h1>Privacy Policy<br><span>Chinese ↔ English Translator</span></h1>
+
+  </div>
+</header>
+
+<div class="wrap">
+
+  <div class="intro-card">
+    This Privacy Policy explains how <strong>Chinese ↔ English Translator</strong> ("the App", "we", "our") collects, uses, stores, and protects your information when you use our translation application on Android. By using the App, you agree to the practices described below.
+  </div>
+
+  <!-- 1 -->
+  <section>
+    <div class="section-num">Section 01</div>
+    <h2>Information We Collect</h2>
+    <p>We collect only the minimum data necessary to provide translation services. Depending on how you use the App, this may include:</p>
+    <ul>
+      <li><strong>Text input</strong> — characters or words you type for translation</li>
+      <li><strong>Images</strong> — photos or screenshots you upload for image-based translation (OCR)</li>
+      <li><strong>PDF files</strong> — documents you upload for document translation</li>
+      <li><strong>Device information</strong> — device model, OS version, and app version for crash reporting and compatibility</li>
+      <li><strong>Usage data</strong> — anonymized analytics such as features used and session duration (no personal identifiers)</li>
+    </ul>
+    <div class="highlight">
+      <strong>⚠ Sensitive Content Notice</strong>
+      Uploaded images and PDFs may contain sensitive personal information. We strongly recommend that you do not upload documents containing financial, medical, or government-issued identification data.
+    </div>
+  </section>
+
+  <!-- 2 -->
+  <section>
+    <div class="section-num">Section 02</div>
+    <h2>How We Use Your Information</h2>
+    <p>We use the collected data solely for the following purposes:</p>
+    <ul>
+      <li>To process and return translation results (text, image, and PDF)</li>
+      <li>To improve translation accuracy and app performance</li>
+      <li>To diagnose crashes and technical errors</li>
+      <li>To comply with applicable laws and Google Play policies</li>
+    </ul>
+    <p>We <strong>do not</strong> use your uploaded content for advertising, profiling, or sale to third parties.</p>
+  </section>
+
+  <!-- 3 -->
+  <section>
+    <div class="section-num">Section 03</div>
+    <h2>Data Storage &amp; Retention</h2>
+    <p>Translation requests (text, images, and PDFs) are processed on secure servers. Content submitted for translation is:</p>
+    <ul>
+      <li>Transmitted via encrypted HTTPS connections</li>
+      <li>Processed transiently and <strong>not stored permanently</strong> on our servers after translation is complete</li>
+      <li>Never linked to a personally identifiable account unless you explicitly create one</li>
+    </ul>
+    <div class="info-box">
+      <strong>Local Storage:</strong> Some preferences (e.g., language settings, history) may be stored locally on your device. You can clear this at any time via your device's app storage settings.
+    </div>
+  </section>
+
+  <!-- 4 -->
+  <section>
+    <div class="section-num">Section 04</div>
+    <h2>Third-Party Services</h2>
+    <p>The App may use the following third-party services, each governed by their own privacy policies:</p>
+    <ul>
+      <li><strong>Translation API provider</strong> — to process translation requests</li>
+      <li><strong>OCR service</strong> — to extract text from uploaded images and PDFs</li>
+      <li><strong>Firebase / Google Analytics</strong> — anonymized crash reporting and usage analytics</li>
+    </ul>
+    <p>We do not sell, rent, or trade your personal information to any third party for marketing purposes.</p>
+  </section>
+
+  <!-- 5 -->
+  <section>
+    <div class="section-num">Section 05</div>
+    <h2>Permissions We Request</h2>
+    <ul>
+      <li><strong>Camera</strong> — to capture images for real-time translation</li>
+      <li><strong>Storage / Files</strong> — to allow you to upload images and PDFs from your device</li>
+      <li><strong>Internet</strong> — to send content to our translation servers and return results</li>
+    </ul>
+    <p>All permissions are used only for the stated translation features. You may revoke permissions at any time via your device settings, though this may limit app functionality.</p>
+  </section>
+
+  <!-- 6 -->
+  <section>
+    <div class="section-num">Section 06</div>
+    <h2>Children's Privacy</h2>
+    <div class="highlight">
+      <strong>Children Under 13</strong>
+      This App is not directed at children under the age of 13. We do not knowingly collect personal information from children under 13. If you are a parent or guardian and believe your child has provided us with personal data, please contact us immediately and we will delete it.
+    </div>
+    <p>If your region defines a higher age threshold (e.g., 16 in the EU), the same commitment applies.</p>
+  </section>
+
+  <!-- 7 -->
+  <section>
+    <div class="section-num">Section 07</div>
+    <h2>Your Rights</h2>
+    <p>Depending on your location, you may have the following rights regarding your data:</p>
+    <ul>
+      <li>Right to access the personal data we hold about you</li>
+      <li>Right to request deletion of your data</li>
+      <li>Right to withdraw consent at any time</li>
+      <li>Right to lodge a complaint with a data protection authority (EU/EEA users)</li>
+    </ul>
+    <p>To exercise any of these rights, contact us at the email address below.</p>
+  </section>
+
+  <!-- 8 -->
+  <section>
+    <div class="section-num">Section 08</div>
+    <h2>Security</h2>
+    <p>We implement industry-standard security measures including:</p>
+    <ul>
+      <li>TLS/HTTPS encryption for all data in transit</li>
+      <li>Secure server infrastructure with access controls</li>
+      <li>Regular security reviews and updates</li>
+    </ul>
+    <p>No method of transmission over the internet is 100% secure. While we strive to protect your data, we cannot guarantee absolute security.</p>
+  </section>
+
+  <!-- 9 -->
+  <section>
+    <div class="section-num">Section 09</div>
+    <h2>Changes to This Policy</h2>
+    <p>We may update this Privacy Policy from time to time to reflect changes in our practices or legal requirements. When we do, we will revise the "Last Updated" date at the top of this page. For significant changes, we will notify users via an in-app notification. Continued use of the App after changes constitutes acceptance of the updated policy.</p>
+  </section>
+
+  <!-- Contact -->
+  <div class="contact-block">
+    <h3>Contact Us</h3>
+    <p>If you have any questions, concerns, or requests regarding this Privacy Policy, please reach out:</p>
+    <p>📧 <a href="mailto:khushalengr143@gmail.com">khushalengr143@gmail.com</a></p>
+  </div>
+
+</div>
+
+<footer>
+  © 2026 Chinese ↔ English Translator App. All rights reserved. &nbsp;·&nbsp; Compliant with Google Play Developer Policy &amp; GDPR.
+</footer>
+
+</body>
+</html>
